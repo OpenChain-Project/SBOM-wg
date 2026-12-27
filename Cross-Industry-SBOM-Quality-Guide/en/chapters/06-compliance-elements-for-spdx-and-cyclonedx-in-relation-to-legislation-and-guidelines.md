@@ -109,7 +109,7 @@ This table consolidates all element requirements from the four standards covered
 
 ### 6.5.1 Required Elements
 
-TR-03182 version 2.1.0 does not allow SPDX v2.
+TR-03183-2 version 2.1.0 does not allow SPDX v2.
 
 | Req. | Element Name | SPDX v3.0 | CycloneDX v1.7 |
 | ----- | :---- | :---- | :---- |
