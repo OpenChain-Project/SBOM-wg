@@ -64,7 +64,7 @@ License information
 Relationship information
 
 * As specified by NTIA SBOM Minimum Elements, the document must specify the primary component of the top level  Software Package and containment relationships, indicating that one component contains another.  
-  For more practical details, please refer to Section “[5.6 Clarifying the Scope of Descriptions and Defining Accountability](05-common-sbom-document-quality-issues-and-improvement-measures.md#5.6-clarifying-the-scope-of-descriptions-and-defining-accountability)”.
+  For more practical details, please refer to Section “[5.6 Clarifying the Scope of Descriptions and Defining Accountability](05-common-sbom-document-quality-issues-and-improvement-measures.md#56-clarifying-the-scope-of-descriptions-and-defining-accountability)”.
 
 Mandatory information required by Specifications and Guidelines  
 When the SBOM document is used for legal or regulatory compliance purposes, the following requirements MUST be strictly observed.
@@ -72,7 +72,7 @@ When the SBOM document is used for legal or regulatory compliance purposes, the 
 * Other mandatory Elements as specified in each Data Format  
   Include all Elements that are mandatory for each Data Format. If the appropriate value for any element is unknown, fill it in with a placeholder such as  'NOASSERTION' in SPDX document, indicating a 'known unknown’.  
   Since each Entity typically processes the SBOM Document using different tools, including these required Elements enhances interoperability and ultimately improves the quality of SBOM Documents across the entire supply chain.  
-  Refer to [“6. Compliance Elements for SPDX and CycloneDX in Relation to Legislation and Guidelines”](06-compliance-elements-for-spdx-and-cyclonedx-in-relation-to-legislation-and-guidelines.md#6.-compliance-elements-for-spdx-and-cyclonedx-in-relation-to-legislation-and-guidelines) for more details.
+  Refer to [“6. Compliance Elements for SPDX and CycloneDX in Relation to Legislation and Guidelines”](06-compliance-elements-for-spdx-and-cyclonedx-in-relation-to-legislation-and-guidelines.md#6-compliance-elements-for-spdx-and-cyclonedx-in-relation-to-legislation-and-guidelines) for more details.
 
 * Other mandatory Elements as specified by the applicable specifications and guidelines that each Entity conforms  
   Include all Elements that are mandatory for each specification and guideline to which each Entity conforms. If the appropriate value for any element is unknown, fill it in with a placeholder such as  'NOASSERTION' in SPDX document, indicating a 'known unknown'.  
@@ -129,7 +129,7 @@ If some components are either not included or ambiguous, they SHALL be reported 
 2. Intentionally Withheld: Information that exists but is deliberately omitted (e.g., proprietary component details subject to confidentiality agreements). 
 
 Clearly labeling the reason for omission helps downstream recipients assess risk accurately and take appropriate action.  
-Refer to the “[5.6 Clarifying the Scope of Descriptions and Defining Accountability](05-common-sbom-document-quality-issues-and-improvement-measures.md#5.6-clarifying-the-scope-of-descriptions-and-defining-accountability)” for more details.
+Refer to the “[5.6 Clarifying the Scope of Descriptions and Defining Accountability](05-common-sbom-document-quality-issues-and-improvement-measures.md#56-clarifying-the-scope-of-descriptions-and-defining-accountability)” for more details.
 
 ### 3.5.1 Verification and reference material
 
